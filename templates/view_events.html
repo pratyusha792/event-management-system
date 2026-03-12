@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>View Events</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="table-box">
+<h2>Event List</h2>
+
+<table border="1">
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Date</th>
+<th>Description</th>
+<th>Action</th>
+</tr>
+
+{% for event in events %}
+<tr>
+<td>{{ event[0] }}</td>
+<td>{{ event[1] }}</td>
+<td>{{ event[2] }}</td>
+<td>{{ event[3] }}</td>
+<td>
+<a href="/edit_event/{{ event[0] }}">Edit</a> |
+<a href="/delete_event/{{ event[0] }}">Delete</a>
+</td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/dashboard">Back to Dashboard</a>
+</div>
+</body>
+</html>

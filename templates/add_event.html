@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Event</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h2>Add New Event</h2>
+
+<form action="/save_event" method="POST">
+
+<input type="text" name="event_name" placeholder="Event Name" required>
+
+<input type="date" name="event_date" required>
+
+<textarea name="description" placeholder="Event Description"></textarea>
+
+<button type="submit">Add Event</button>
+
+</form>
+
+<a href="/dashboard">Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

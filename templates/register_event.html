@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register for Event</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Register For Event</h2>
+    <form action="/register_event" method="POST">
+        <input type="number" name="student_id" placeholder="Student ID" required>
+        <input type="number" name="event_id" placeholder="Event ID" required>
+        <button type="submit">Register</button>
+    </form>
+    <a href="/dashboard">Back</a>
+</div>
+
+</body>
+</html>
